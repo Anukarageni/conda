@@ -1,0 +1,4 @@
+conda create -n chem python=3.10 -y
+conda activate chem
+conda install -c conda-forge rdkit pandas scikit-learn joblib -y
+  
